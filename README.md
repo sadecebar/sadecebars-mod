@@ -23,6 +23,75 @@ It isn't trying to be an everything mod for SkyBlock. That's why it's called Sad
 
 Every part can be switched off. Open the settings with `/sadecebar` or `/sbmod`, or through Mod Menu.
 
+## Pictures
+
+Click a picture to see it bigger.
+
+### Your loot on the screen
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="gallery/corpse-loot.jpg"><img src="gallery/corpse-loot.jpg" alt="Frozen Corpse loot"></a><br><b>Frozen Corpse loot</b><br>Your corpse loot on the screen. ??? hides the best drop.</td>
+<td width="50%" valign="top"><a href="gallery/nucleus-loot.jpg"><img src="gallery/nucleus-loot.jpg" alt="Crystal Nucleus loot"></a><br><b>Crystal Nucleus loot</b><br>Everything from your run, with the profit.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="gallery/pristine-gem.jpg"><img src="gallery/pristine-gem.jpg" alt="Pristine gems"></a><br><b>Pristine gems</b><br>A gem flies out when Pristine triggers.</td>
+<td width="50%" valign="top"><a href="gallery/drop-popup.jpg"><img src="gallery/drop-popup.jpg" alt="Drop Pop-up"></a><br><b>Drop Pop-up</b><br>A pop-up for the rare drops you pick.</td>
+</tr>
+</table>
+
+### Lists and tracker
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="gallery/forge-list.jpg"><img src="gallery/forge-list.jpg" alt="Forge to-do list"></a><br><b>Forge to-do list</b><br>What you have and what you still need.</td>
+<td width="50%" valign="top"><a href="gallery/shard-list.jpg"><img src="gallery/shard-list.jpg" alt="Shard to-do list"></a><br><b>Shard to-do list</b><br>The quickest way to the shards you want.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="gallery/accessories.jpg"><img src="gallery/accessories.jpg" alt="Accessory Helper"></a><br><b>Accessory Helper</b><br>Accessories you are missing and how to get them.</td>
+<td width="50%" valign="top"><a href="gallery/glacite-tracker.jpg"><img src="gallery/glacite-tracker.jpg" alt="Glacite Tunnels tracker"></a><br><b>Glacite Tunnels tracker</b><br>Your items, profit and profit per hour.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="gallery/forge-page.jpg"><img src="gallery/forge-page.jpg" alt="My forge"></a><br><b>My forge</b><br>What you are forging and when it is done.</td>
+<td width="50%" valign="top"><a href="gallery/drop-popup-settings.jpg"><img src="gallery/drop-popup-settings.jpg" alt="Settings"></a><br><b>Settings</b><br>Every part can be changed or turned off.</td>
+</tr>
+</table>
+
+### Cutscenes
+
+They use your own skin, armor and items.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="gallery/cutscene-divans-alloy.jpg"><img src="gallery/cutscene-divans-alloy.jpg" alt="Divan's Alloy"></a><br><b>Divan's Alloy</b><br>Plays when you get a Divan's Alloy.</td>
+<td width="50%" valign="top"><a href="gallery/cutscene-jade-dye.jpg"><img src="gallery/cutscene-jade-dye.jpg" alt="Jade Dye"></a><br><b>Jade Dye</b><br>Plays when you get a Jade Dye.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="gallery/cutscene-quick-claw.jpg"><img src="gallery/cutscene-quick-claw.jpg" alt="Quick Claw"></a><br><b>Quick Claw</b><br>Plays when you get a Quick Claw.</td>
+<td width="50%" valign="top"><a href="gallery/cutscene-scatha-pet.jpg"><img src="gallery/cutscene-scatha-pet.jpg" alt="Scatha pet"></a><br><b>Scatha pet</b><br>Plays when you get a Scatha pet.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="gallery/cutscene-shattered-locket.jpg"><img src="gallery/cutscene-shattered-locket.jpg" alt="Shattered Locket"></a><br><b>Shattered Locket</b><br>Plays when you get a Shattered Locket from a corpse.</td>
+<td width="50%" valign="top"><a href="gallery/cutscene-frostbitten-dye.jpg"><img src="gallery/cutscene-frostbitten-dye.jpg" alt="Frostbitten Dye"></a><br><b>Frostbitten Dye</b><br>Plays when you get a Frostbitten Dye from a corpse.</td>
+</tr>
+</table>
+
+### Coming later: dragon loot
+
+This is only a preview. Type `/dragonreveal legendary` in SkyBlock to see it. Real dragon drops will start it in a later version.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="gallery/dragon-loot.jpg"><img src="gallery/dragon-loot.jpg" alt="Dragon loot (preview)"></a><br><b>Dragon loot (preview)</b><br>Your dragon loot on the screen.</td>
+<td width="50%" valign="top"><a href="gallery/dragon-egg.jpg"><img src="gallery/dragon-egg.jpg" alt="Ender Dragon egg (preview)"></a><br><b>Ender Dragon egg (preview)</b><br>The egg cracks open.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="gallery/dragon-legendary.jpg"><img src="gallery/dragon-legendary.jpg" alt="Legendary Ender Dragon (preview)"></a><br><b>Legendary Ender Dragon (preview)</b><br>The dragon comes out.</td>
+</tr>
+</table>
+
+These are real screenshots from the game, some from a test world, edited with help from Claude.
+
 ## Download
 
 Get the newest `sadecebar-mod-….jar` from [Releases](https://github.com/sadecebar/sadecebars-mod/releases) and put it in your `mods` folder.
