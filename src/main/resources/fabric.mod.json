@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "sadecebar_drills",
+  "version": "5.24.0",
+  "name": "Sadecebar's Mod",
+  "description": "Sadecebar's SkyBlock mod. Forge to-do list beside the forge menus, shard to-do list beside the Hunting Box, Attribute and Fusion menus, Accessory Helper beside the Accessory Bag, pop-ups for the rare drops you pick, the drops of a Crystal Nucleus run and of Frozen Corpses on the screen with cutscenes for the rarest ones, and pack priority for Sadecebar's SkyBlock 3D. Configure it with /sadecebar. Display only: it never clicks, moves items or sends anything to the server. Forge recipes: NotEnoughUpdates-REPO (MIT License, Copyright (c) 2020 Moulberry). Shard data and calculation: SkyShards (MIT License, Copyright (c) 2026 Campion).",
+  "authors": [
+    "Sadecebar"
+  ],
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "sadecebar_drills.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=26.2",
+    "fabric-api": "*",
+    "java": ">=25"
+  },
+  "contributors": [
+    "NotEnoughUpdates-REPO contributors (forge recipe and accessory data)",
+    "Campion and the SkyShards contributors (shard data and calculation)"
+  ],
+  "entrypoints": {
+    "client": [
+      "dev.sadecebar.drills.popup.PopupMod"
+    ],
+    "modmenu": [
+      "dev.sadecebar.drills.popup.ModMenuIntegration"
+    ],
+    "rei_client": [
+      "dev.sadecebar.drills.forge.ReiZones"
+    ]
+  },
+  "suggests": {
+    "modmenu": "*",
+    "scathapro": "*",
+    "roughlyenoughitems": "*"
+  }
+}

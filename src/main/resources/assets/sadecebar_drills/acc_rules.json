@@ -1,0 +1,20 @@
+{
+  "stages": ["Starter", "Amateur", "Intermediate", "Skilled", "Expert", "Professional", "Master"],
+  "power": {"COMMON": 3, "UNCOMMON": 5, "RARE": 8, "EPIC": 12, "LEGENDARY": 16, "MYTHIC": 22, "SPECIAL": 0},
+  "sameThing": {"Abicase": ["ABICASE_"], "Party Hat": ["PARTY_HAT_", "BALLOON_HAT_", "CAKE_HAT_"]},
+  "confirmedLines": [
+    "FISH_AFFINITY_TALISMAN>FISH_AFFINITY_RING", "FISH_AFFINITY_RING>FISH_AFFINITY_ARTIFACT", "FISH_AFFINITY_ARTIFACT>FISH_AFFINITY_RELIC", "FISH_AFFINITY_RELIC>FISH_AFFINITY_HEIRLOOM",
+    "WOLF_RING>WOLF_ARTIFACT",
+    "CRUX_TALISMAN_1>CRUX_TALISMAN_2", "CRUX_TALISMAN_2>CRUX_TALISMAN_3", "CRUX_TALISMAN_3>CRUX_TALISMAN_4", "CRUX_TALISMAN_4>CRUX_TALISMAN_5", "CRUX_TALISMAN_5>CRUX_TALISMAN_6", "CRUX_TALISMAN_6>CRUX_TALISMAN_7"
+  ],
+  "noRecomb": ["BEASTSLAYERS_CODEX", "BOOK_OF_PROGRESSION", "PANDORAS_BOX", "RUNEBOOK", "VOTER_BADGE", "VOTER_BADGE_VIP", "VOTER_BADGE_ELITE", "VOTER_BADGE_SUPREME"],
+  "collections": {
+    "Farming": ["Cactus", "Carrot", "Cocoa Beans", "Feather", "Leather", "Melon Slice", "Moonflower", "Mushroom", "Raw Mutton", "Nether Wart", "Potato", "Pumpkin", "Raw Chicken", "Raw Porkchop", "Raw Rabbit", "Seeds", "Sugar Cane", "Sunflower", "Wheat", "Wild Rose"],
+    "Mining": ["Coal", "Cobblestone", "Copper Ingot", "Diamond", "Emerald", "End Stone", "Gemstone", "Glacite", "Glowstone Dust", "Gold Ingot", "Gravel", "Hard Stone", "Ice", "Iron Ingot", "Lapis Lazuli", "Mithril", "Mycelium", "Nether Quartz", "Netherrack", "Obsidian", "Red Sand", "Redstone Dust", "Sand", "Sulphur", "Tungsten", "Umber"],
+    "Combat": ["Blaze Rod", "Bone", "Chili Pepper", "Ender Pearl", "Ghast Tear", "Gunpowder", "Magma Cream", "Rotten Flesh", "Slimeball", "Spider Eye", "String"],
+    "Foraging": ["Acacia Log", "Birch Log", "Dark Oak Log", "Fig Log", "Helix Log", "Honeycomb", "Jungle Log", "Lushlilac", "Mangrove Log", "Oak Log", "Ruby Veilshroom", "Sea Lumies", "Spruce Log", "Tender Wood", "Vinesap"],
+    "Fishing": ["Clay Ball", "Ink Sac", "Lily Pad", "Lotus", "Magmafish", "Prismarine Crystals", "Prismarine Shard", "Pufferfish", "Raw Cod", "Raw Salmon", "Sponge", "Tropical Fish"],
+    "Rift": ["Agaricus Cap", "Caducous Stem", "Half-Eaten Carrot", "Hemovibe", "Living Metal Heart", "Timite", "Wilted Berberis"]
+  },
+  "enrichmentBits": 5000
+}

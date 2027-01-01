@@ -1,0 +1,68 @@
+{
+  "source": "https://hypixelskyblock.minecraft.wiki",
+  "date": "2026-12-28",
+  "about": "Recipes that changed in 0.28 (2026-12-08). Used only while the data still has exactly the old recipe.",
+  "accessories": {
+    "SEA_CREATURE_TALISMAN": {
+      "old": [
+        {
+          "t": "crafting",
+          "i": {
+            "SPONGE": 18
+          }
+        }
+      ],
+      "r": [
+        {
+          "t": "crafting",
+          "i": {
+            "ENCHANTED_SPONGE": 8
+          }
+        }
+      ]
+    },
+    "SEA_CREATURE_RING": {
+      "old": [
+        {
+          "t": "crafting",
+          "i": {
+            "ENCHANTED_SPONGE": 2,
+            "SEA_CREATURE_TALISMAN": 1,
+            "SPONGE": 6
+          }
+        }
+      ],
+      "r": [
+        {
+          "t": "crafting",
+          "i": {
+            "ENCHANTED_SPONGE": 16,
+            "SEA_CREATURE_TALISMAN": 1
+          }
+        }
+      ]
+    }
+  },
+  "next": [
+    {
+      "old": {
+        "POWDER_OF_ONE": "POWDER_OF_THE_PEOPLE",
+        "POWDER_OF_THE_PEOPLE": "POWDER_OF_THE_FEW",
+        "POWDER_OF_THE_MANY": ""
+      },
+      "new": {
+        "POWDER_OF_ONE": "POWDER_OF_THE_FEW",
+        "POWDER_OF_THE_PEOPLE": "",
+        "POWDER_OF_THE_MANY": "POWDER_OF_THE_PEOPLE"
+      }
+    },
+    {
+      "old": {
+        "PESTHUNTER_ARTIFACT": ""
+      },
+      "new": {
+        "PESTHUNTER_ARTIFACT": "PESTHUNTER_RELIC"
+      }
+    }
+  ]
+}

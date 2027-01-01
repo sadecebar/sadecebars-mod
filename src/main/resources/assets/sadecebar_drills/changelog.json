@@ -1,0 +1,338 @@
+[
+  {
+    "version": "5.24.0",
+    "date": "2027-01-01",
+    "changes": [
+      "Pristine: the page now explains what it does and its tab has an icon",
+      "New settings: all or only gold, when a gem is gold, size, length, distance",
+      "Test gems shows them with your settings"
+    ]
+  },
+  {
+    "version": "5.23.0",
+    "date": "2026-12-31",
+    "changes": [
+      "Pristine: a small 3D gem flies out of the block with the amount",
+      "A lot at once is bigger and gold",
+      "The lines in your chat stay as they are",
+      "Switch and test: Drop Pop-up, page Pristine"
+    ]
+  },
+  {
+    "version": "5.22.1",
+    "date": "2026-12-29",
+    "changes": [
+      "A cutscene no longer plays twice when the server's ALLOY! line comes late",
+      "The same for Jade Dye, Quick Claw, Shattered Locket and Frostbitten Dye"
+    ]
+  },
+  {
+    "version": "5.22.0",
+    "date": "2026-12-29",
+    "changes": [
+      "Accessories you buy: the list shows the price, material or coins",
+      "A line in the chat when you can buy one",
+      "Special NPCs: how long they stay, or when they come back",
+      "A line in the chat when one is back and you can buy something",
+      "Bits, Motes and others are known after the game showed them once"
+    ]
+  },
+  {
+    "version": "5.21.1",
+    "date": "2026-12-28",
+    "changes": [
+      "Sea Creature Talisman and Ring: the new recipes with Enchanted Sponge",
+      "Piggy Bank: how to make one, not how to repair a broken one",
+      "Right order of the Powder and Pesthunter accessories",
+      "All other accessory and forge recipes checked"
+    ]
+  },
+  {
+    "version": "5.21.0",
+    "date": "2026-12-28",
+    "changes": [
+      "Accessories: a line in the chat when you have everything to craft one",
+      "Hover the name to see what it needs and where it is",
+      "In the bag these are on top of the list, with a red ! on the tab",
+      "Can be switched off in the tab Accessories of this menu"
+    ]
+  },
+  {
+    "version": "5.20.0",
+    "date": "2026-12-28",
+    "changes": [
+      "Accessories: the list is half as tall, scroll to see more",
+      "Only what is missing and possible right now is shown",
+      "Every requirement shows if you meet it, or which menu to open once",
+      "Emerald trades that only exist in Stranded are gone",
+      "Nothing stops a cutscene any more, only holding the skip key"
+    ]
+  },
+  {
+    "version": "5.19.0",
+    "date": "2026-12-28",
+    "changes": [
+      "New: Accessory Helper beside your Accessory Bag",
+      "Missing: every accessory you do not have, and how to get it",
+      "Upgrades: the next tier, its recipe and what you need",
+      "Improve: where a Recombobulator or an Enrichment is missing",
+      "Small R and E on the accessories in the bag",
+      "New tab Accessories in this menu"
+    ]
+  },
+  {
+    "version": "5.18.1",
+    "date": "2026-12-28",
+    "changes": [
+      "Scatha cutscene: always full screen, the window sizes are gone",
+      "Opening your inventory or a menu no longer ends it",
+      "Tests of Scatha and corpses write nothing in the chat"
+    ]
+  },
+  {
+    "version": "5.18.0",
+    "date": "2026-12-28",
+    "changes": [
+      "Scatha pet: a cutscene that starts with your last hit",
+      "Damage, a teleport, a menu or a new worm ends it at once",
+      "Full screen or in a window, with or without camera shake",
+      "Hall of Fame: every Scatha pet you got, with a Replay button",
+      "Try it: /scathareveal",
+      "Drop Pop-up: 7 new drops that left the Dark Auction"
+    ]
+  },
+  {
+    "version": "5.17.0",
+    "date": "2026-12-28",
+    "changes": [
+      "Scatha pet: a card with your Scathas and Magic Find",
+      "Nothing in the chat or from other mods tells it before",
+      "On or off: Cutscenes, Scatha",
+      "Corpses tab: the recorder counts only corpses there, no dragons"
+    ]
+  },
+  {
+    "version": "5.16.0",
+    "date": "2026-12-28",
+    "changes": [
+      "Getting ready for the new Accessory Helper",
+      "Open your Accessory Bag: the mod writes down what it shows",
+      "Only into a file on your own computer"
+    ]
+  },
+  {
+    "version": "5.15.1",
+    "date": "2026-12-26",
+    "changes": [
+      "Tracker: every reset asks \"Are you sure?\" with Yes and No first"
+    ]
+  },
+  {
+    "version": "5.15.0",
+    "date": "2026-12-26",
+    "changes": [
+      "SkyHanni's big title about loot waits until your loot is revealed",
+      "Nucleus runs: the profit stands under the drops",
+      "On or off: Cutscenes, Nucleus, Profit"
+    ]
+  },
+  {
+    "version": "5.14.0",
+    "date": "2026-12-26",
+    "changes": [
+      "Tracker: new style \"Window\" with a see-through background",
+      "Choose it in the menu: Glacite Tunnels, Style"
+    ]
+  },
+  {
+    "version": "5.13.1",
+    "date": "2026-12-26",
+    "changes": [
+      "The Tracker tab is called Glacite Tunnels now",
+      "Tracker: [Session] and [Total] are only there with your inventory open",
+      "Tracker: crafting gems while mining the same ones no longer loses some of them"
+    ]
+  },
+  {
+    "version": "5.13.0",
+    "date": "2026-12-26",
+    "changes": [
+      "Fixed: the tracker did not show in the Glacite Tunnels, only in mineshafts",
+      "Corpse loot: the profit stands under it",
+      "It comes after all loot can be seen, so a \"???\" stays a secret",
+      "Same prices as the tracker, keys cost nothing on Ironman",
+      "On or off: Cutscenes, Corpses, Profit",
+      "Fixed: lines of other mods, like SkyHanni's \"Profit for Lapis Corpse\", told the loot too early"
+    ]
+  },
+  {
+    "version": "5.12.1",
+    "date": "2026-12-26",
+    "changes": [
+      "Tracker: item names have the color of their rarity",
+      "Tracker: leaving a mineshaft no longer counts it a second time"
+    ]
+  },
+  {
+    "version": "5.12.0",
+    "date": "2026-12-26",
+    "changes": [
+      "New tab in the Shard to-do list: Extras",
+      "Shows what your extra shards of maxed attributes can still make",
+      "Only shards you still need, the hardest to get first, with what they do",
+      "The two shards to use get a green frame in the fusion menus"
+    ]
+  },
+  {
+    "version": "5.11.0",
+    "date": "2026-12-25",
+    "changes": [
+      "New: Glacite Tunnels Tracker, shows your profit in the tunnels and mineshafts",
+      "Counts what you mine, mob drops and corpse loot, with bazaar or NPC prices",
+      "Session or Total: click the word while your inventory is open",
+      "Short list: the best items, the rest is one line",
+      "The time stops when you are AFK",
+      "Ironman: no costs for corpse keys",
+      "Settings are in the new Tracker tab"
+    ]
+  },
+  {
+    "version": "5.10.2",
+    "date": "2026-12-25",
+    "changes": [
+      "Lapis, Umber and Tungsten corpses show \"???\" only when there is good loot in them",
+      "Good: purple or better, plates, the Ice Cold book and your own list",
+      "Vanguard corpses always have a \"???\", as before"
+    ]
+  },
+  {
+    "version": "5.10.1",
+    "date": "2026-12-25",
+    "changes": [
+      "Nucleus, Dragon and Corpses are together in one tab: Cutscenes",
+      "Each of them has its own tab inside",
+      "Place, sound, volume and skip key are in the Settings tab there, the same for all three"
+    ]
+  },
+  {
+    "version": "5.10.0",
+    "date": "2026-12-25",
+    "changes": [
+      "Corpse loot rolls on the screen, the best item hides behind \"???\"",
+      "Cutscene for the Shattered Locket",
+      "Cutscene for the Frostbitten Dye, it colors your armor piece by piece",
+      "Try them with /corpsereveal locket and /corpsereveal dye",
+      "Corpses page: Rolls or Plain, and both cutscenes on or off"
+    ]
+  },
+  {
+    "version": "5.9.0",
+    "date": "2026-12-25",
+    "changes": [
+      "Frozen Corpses: your loot on the screen as real 3D items",
+      "The chat shows the loot lines after that, not before",
+      "Two corpses quickly after each other: first one, then the other",
+      "New Corpses page, try it with /corpsereveal",
+      "Recorder for dragons and mineshafts, so the next reveals fit your game",
+      "Dragon reveal to try with /dragonreveal, real dragons come after your recording"
+    ]
+  },
+  {
+    "version": "5.6.0",
+    "date": "2026-12-24",
+    "changes": [
+      "Crystal Nucleus: all your drops on the screen as real 3D items",
+      "Cutscenes for Quick Claw, Jade Dye and Divan's Alloy",
+      "New Nucleus page: turn it on or off, move it, and test it",
+      "Hold Backspace to skip a cutscene, you can change the key",
+      "Open your Pets menu once, so the Quick Claw cutscene can show your own pet"
+    ]
+  },
+  {
+    "version": "5.5.2",
+    "date": "2026-12-23",
+    "changes": [
+      "A red ! on the Forge tab when something is ready"
+    ]
+  },
+  {
+    "version": "5.5.1",
+    "date": "2026-12-23",
+    "changes": [
+      "Shard list starts on your to-do page"
+    ]
+  },
+  {
+    "version": "5.5.0",
+    "date": "2026-12-23",
+    "changes": [
+      "Shard to-do list beside the Hunting Box, Attribute Menu and Fusion Box",
+      "New page \"My forge\": a smith shows what you forge and how long it still takes",
+      "Search a shard and see what to hunt and what to fuse",
+      "Uses the shards you already have",
+      "Reads Hunting Fortune, levels and owned shards from your menus"
+    ]
+  },
+  {
+    "version": "5.4.0",
+    "date": "2026-12-23",
+    "changes": [
+      "New Shards page, the start of the Shard Planner",
+      "/sadecebar shards 64 Hideoncave shows the fastest way",
+      "Records your shard menus, so your stats can be read next",
+      "Fixed a crash when opening the menu from the title screen",
+      "The menu only opens in Hypixel SkyBlock",
+      "Sharper item name on the pop-up",
+      "No more squares behind the menu icons"
+    ]
+  },
+  {
+    "version": "5.3.0",
+    "date": "2026-12-23",
+    "changes": [
+      "Item name on the pop-up, in its rarity color",
+      "Pop-ups is now Drop Pop-up, with the drop list inside",
+      "Forge times count your open forge slots",
+      "Button in the Game Menu opens this menu",
+      "The J key is gone, use /sadecebar",
+      "New icons",
+      "This change log"
+    ]
+  },
+  {
+    "version": "5.2.0",
+    "date": "2026-12-23",
+    "changes": [
+      "New menu in one window",
+      "Reads how many forge slots you have open",
+      "Reads your Quick Forge perk and mayor Cole",
+      "Tips: what you could forge next",
+      "Parts of a goal start closed"
+    ]
+  },
+  {
+    "version": "5.1.0",
+    "date": "2026-12-23",
+    "changes": [
+      "Forge to-do list beside the forge menus",
+      "Counts items in inventory, backpacks and sacks",
+      "Shows where your items are"
+    ]
+  },
+  {
+    "version": "5.0.3",
+    "date": "2026-12-19",
+    "changes": [
+      "Sounds for the pop-ups"
+    ]
+  },
+  {
+    "version": "5.0.0",
+    "date": "2026-12-18",
+    "changes": [
+      "Pop-ups for rare drops",
+      "Choose which drops pop up",
+      "Menu with /sadecebar"
+    ]
+  }
+]

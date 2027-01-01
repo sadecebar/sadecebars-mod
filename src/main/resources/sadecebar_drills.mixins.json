@@ -1,0 +1,23 @@
+{
+  "required": false,
+  "package": "dev.sadecebar.drills.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "PackRepositoryMixin",
+    "ContainerScreenAccessor",
+    "ChatKeepMixin",
+    "ModLineMixin",
+    "OtherTitleMixin",
+    "StagePoseMixin",
+    "KeyPressMixin",
+    "MousePressMixin",
+    "LootHideMixin",
+    "DropEffectMixin",
+    "ScathaProMixin",
+    "DropSoundMixin",
+    "DropTitleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -1,0 +1,222 @@
+{
+ "source": "https://hypixelskyblock.minecraft.wiki",
+ "date": "2026-12-28",
+ "money": {
+  "SKYBLOCK_COIN": {
+   "name": "Coins",
+   "read": "Purse|Piggy",
+   "hint": "Known after the game has shown it once"
+  },
+  "BANK": {
+   "name": "Bank",
+   "read": "Bank",
+   "hint": "Known after the game has shown it once"
+  },
+  "SKYBLOCK_BIT": {
+   "name": "Bits",
+   "read": "Bits",
+   "hint": "Known after the game has shown it once"
+  },
+  "SKYBLOCK_NORTH_STAR": {
+   "name": "North Stars",
+   "read": "North Stars?",
+   "hint": "Known after you were in Jerry's Workshop once"
+  },
+  "SKYBLOCK_COPPER": {
+   "name": "Brass",
+   "read": "Copper|Brass",
+   "hint": "Known after you were in your Garden once"
+  },
+  "SKYBLOCK_PELT": {
+   "name": "Pelts",
+   "read": "Pelts?",
+   "hint": "Known after you were in the Mushroom Desert once"
+  },
+  "SKYBLOCK_MOTE": {
+   "name": "Motes",
+   "read": "Motes?",
+   "hint": "Known after you were in the Rift once"
+  },
+  "SKYBLOCK_CARNIVAL_POINT": {
+   "name": "Carnival Tokens",
+   "read": "Carnival Tokens?",
+   "hint": "Known after you were at the Carnival once"
+  },
+  "SKYBLOCK_KERNEL": {
+   "name": "Kernels",
+   "read": "Kernels?",
+   "hint": "Known after the game has shown it once"
+  },
+  "SKYBLOCK_PEST": {
+   "name": "Pests",
+   "read": "Pests in Vacuum",
+   "menu": "^Vacuum Bag: ([\\d,]+) Pests?",
+   "hint": "Known when your vacuum is in the inventory"
+  },
+  "SKYBLOCK_BINGO_POINT": {
+   "name": "Bingo Points",
+   "read": "Bingo Points?",
+   "hint": "Known after the game has shown it once"
+  },
+  "SKYBLOCK_BRONZE_MEDAL": {
+   "name": "Bronze Medals",
+   "read": "",
+   "hint": "The mod cannot see your medals"
+  },
+  "SKYBLOCK_SILVER_MEDAL": {
+   "name": "Silver Medals",
+   "read": "",
+   "hint": "The mod cannot see your medals"
+  },
+  "SKYBLOCK_GOLD_MEDAL": {
+   "name": "Gold Medals",
+   "read": "",
+   "hint": "The mod cannot see your medals"
+  },
+  "ESSENCE_WITHER": {
+   "name": "Wither Essence",
+   "read": "",
+   "hint": "Known after the game has shown it once"
+  },
+  "ESSENCE_SUN_GECKO": {
+   "name": "Sun Gecko Essence",
+   "read": "",
+   "hint": "Known after the game has shown it once"
+  },
+  "SKYBLOCK_CHOCOLATE": {
+   "name": "Chocolate",
+   "read": "",
+   "menu": "^([\\d,]+) Chocolate$",
+   "hint": "Known after you opened the Chocolate Factory once"
+  }
+ },
+ "npcs": {
+  "Fear Mongerer": {
+   "when": "season",
+   "month": 8,
+   "day": 26,
+   "days": 9,
+   "text": "Around the Spooky Festival"
+  },
+  "Baker": {
+   "when": "season",
+   "month": 12,
+   "day": 29,
+   "days": 3,
+   "text": "During the New Year Celebration"
+  },
+  "Pig Shop": {
+   "when": "year",
+   "year": 479,
+   "text": "During the Year of the Pig"
+  },
+  "Agnes": {
+   "when": "year",
+   "year": 476,
+   "text": "During the Year of the Witch"
+  },
+  "Lukas the Aquarist": {
+   "when": "year",
+   "year": 486,
+   "text": "During the Year of the Seal"
+  },
+  "Einary": {
+   "when": "december",
+   "text": "Only in December"
+  },
+  "Bingo Shop": {
+   "when": "bingo",
+   "days": 10,
+   "text": "In the first days of every month"
+  },
+  "Feast Baker Scott": {
+   "when": "feast",
+   "text": "Only during the Grand Feast"
+  },
+  "Zodd": {
+   "when": "",
+   "text": "Sometimes in The Catacombs, Floor V or above"
+  },
+  "Doug": {
+   "when": "",
+   "text": "Only during the Carnival"
+  },
+  "Tyashoi Alchemist": {
+   "when": "",
+   "text": "Only during The Great Spook"
+  },
+  "Drakuu": {
+   "when": "",
+   "text": "Only during a cataclysmic eruption"
+  }
+ },
+ "needs": {
+  "SHADY_RING": "1 item from the Dark Auction",
+  "CROOKED_ARTIFACT": "3 items from the Dark Auction",
+  "SEAL_OF_THE_FAMILY": "7 items from the Dark Auction",
+  "APPLICANT_STATEMENT": "Novice Frog Collector",
+  "STUDENT_STUDIES": "Adept Frog Collector",
+  "MASTER_THESIS": "Expert Frog Collector",
+  "PHD_GRIMOIRE": "Master Frog Collector",
+  "ODGERS_BRONZE_TOOTH": "Novice Trophy Fisher",
+  "ODGERS_SILVER_TOOTH": "Adept Trophy Fisher",
+  "ODGERS_GOLD_TOOTH": "Expert Trophy Fisher",
+  "ODGERS_DIAMOND_TOOTH": "Master Trophy Fisher",
+  "MOONGLADE_TALISMAN": "Agatha Milestone I",
+  "MOONGLADE_RING": "Agatha Milestone III",
+  "MOONGLADE_ARTIFACT": "Agatha Milestone V",
+  "TORRHUS_TALISMAN": "Miria Milestone I",
+  "TORRHUS_RING": "Miria Milestone III",
+  "TORRHUS_ARTIFACT": "Miria Milestone V",
+  "KUUDRA_FOLLOWER_ARTIFACT": "full Kuudra Follower Armor",
+  "HARMONIOUS_SURGERY_TOOLKIT": "a Larva Silk for Argofay Bughunter",
+  "NIBBLE_CHOCOLATE_STICK": "Chocolate Factory II",
+  "SMOOTH_CHOCOLATE_BAR": "Chocolate Factory II",
+  "RICH_CHOCOLATE_CHUNK": "Chocolate Factory III",
+  "GANACHE_CHOCOLATE_SLAB": "Chocolate Factory III",
+  "PRESTIGE_CHOCOLATE_REALM": "Chocolate Factory IV"
+ },
+ "shops": {
+  "NIBBLE_CHOCOLATE_STICK": {
+   "n": "Chocolate Shop",
+   "i": {
+    "SKYBLOCK_CHOCOLATE": 250000000
+   }
+  },
+  "SMOOTH_CHOCOLATE_BAR": {
+   "n": "Chocolate Shop",
+   "i": {
+    "NIBBLE_CHOCOLATE_STICK": 1,
+    "SKYBLOCK_CHOCOLATE": 1000000000
+   }
+  },
+  "RICH_CHOCOLATE_CHUNK": {
+   "n": "Chocolate Shop",
+   "i": {
+    "SMOOTH_CHOCOLATE_BAR": 1,
+    "SKYBLOCK_CHOCOLATE": 2000000000
+   }
+  },
+  "GANACHE_CHOCOLATE_SLAB": {
+   "n": "Chocolate Shop",
+   "i": {
+    "RICH_CHOCOLATE_CHUNK": 1,
+    "SKYBLOCK_CHOCOLATE": 3000000000
+   }
+  },
+  "PRESTIGE_CHOCOLATE_REALM": {
+   "n": "Chocolate Shop",
+   "i": {
+    "GANACHE_CHOCOLATE_SLAB": 1,
+    "SKYBLOCK_CHOCOLATE": 4500000000
+   }
+  }
+ },
+ "items": {
+  "SKYBLOCK_CHOCOLATE": {
+   "i": "minecraft:dye",
+   "d": 3,
+   "n": "§6Chocolate"
+  }
+ }
+}
