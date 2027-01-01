@@ -23,6 +23,10 @@ It isn't trying to be an everything mod for SkyBlock. That's why it's called Sad
 
 Every part can be switched off. Open the settings with `/sadecebar` or `/sbmod`, or through Mod Menu.
 
+## Download
+
+Get the newest `sadecebar-mod-….jar` from [Releases](https://github.com/sadecebar/sadecebars-mod/releases) and put it in your `mods` folder.
+
 ## What you need
 
 - Minecraft 26.2 and Java 25

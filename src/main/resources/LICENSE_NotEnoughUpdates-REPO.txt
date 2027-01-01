@@ -1,4 +1,4 @@
-Applies to assets/sadecebar_drills/forge_data.json and acc_data.json, made from https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO
+Applies to forge_data.json, acc_data.json, shard_data.json, track_items.json, nucleus_items.json, corpse_items.json, dragon_items.json and scatha_items.json in assets/sadecebar_drills, made from https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO
 
 MIT License
 

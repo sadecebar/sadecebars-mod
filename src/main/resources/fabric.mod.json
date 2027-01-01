@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "sadecebar_drills",
-  "version": "5.24.0",
+  "version": "5.24.1",
   "name": "Sadecebar's Mod",
   "description": "Sadecebar's SkyBlock mod. Forge to-do list beside the forge menus, shard to-do list beside the Hunting Box, Attribute and Fusion menus, Accessory Helper beside the Accessory Bag, pop-ups for the rare drops you pick, the drops of a Crystal Nucleus run and of Frozen Corpses on the screen with cutscenes for the rarest ones, and pack priority for Sadecebar's SkyBlock 3D. Configure it with /sadecebar. Display only: it never clicks, moves items or sends anything to the server. Forge recipes: NotEnoughUpdates-REPO (MIT License, Copyright (c) 2020 Moulberry). Shard data and calculation: SkyShards (MIT License, Copyright (c) 2026 Campion).",
   "authors": [
@@ -21,6 +21,11 @@
     "minecraft": ">=26.2",
     "fabric-api": "*",
     "java": ">=25"
+  },
+  "contact": {
+    "homepage": "https://github.com/sadecebar/sadecebars-mod",
+    "sources": "https://github.com/sadecebar/sadecebars-mod",
+    "issues": "https://github.com/sadecebar/sadecebars-mod/issues"
   },
   "contributors": [
     "NotEnoughUpdates-REPO contributors (forge recipe and accessory data)",
